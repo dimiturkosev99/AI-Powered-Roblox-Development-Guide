@@ -1,0 +1,34 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor and tool settings
+.vscode/
+.idea/
+.obsidian/
+
+# Temporary and backup files
+*.tmp
+*.bak
+*.swp
+*~
+
+# Roblox game files (this repository is documentation only)
+*.rbxl
+*.rbxlx
+*.rbxm
+*.rbxmx
+
+# Blender files and backups
+*.blend1
+*.blend@
+
+# Secrets (never commit these)
+.env
+*.key
+*.pem
+secrets.*
+
+# Archives
+*.zip
